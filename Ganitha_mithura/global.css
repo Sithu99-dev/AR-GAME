@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom character animations */
+@layer components {
+  .character-container {
+    @apply items-center justify-center relative;
+  }
+  
+  .speech-bubble-tail {
+    @apply absolute -top-2 left-1/2 transform -translate-x-1/2;
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid white;
+  }
+  
+  .thinking-dots {
+    @apply flex space-x-1;
+  }
+  
+  .thinking-dot {
+    @apply w-2 h-2 bg-gray-400 rounded-full animate-pulse;
+  }
+}
